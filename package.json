@@ -51,7 +51,7 @@
     "wait-on": "latest"
   },
   "dependencies": {
-    "music-metadata": "^11.16.0",
+    "music-metadata": "^13.1.0",
     "webamp": "^2.3.1"
   }
 }
