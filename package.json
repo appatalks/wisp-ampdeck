@@ -45,7 +45,7 @@
   "devDependencies": {
     "@vitejs/plugin-react": "latest",
     "concurrently": "latest",
-    "electron": "^45.6.1",
+    "electron": "^45.8.2",
     "electron-builder": "^26.18.0",
     "vite": "latest",
     "wait-on": "latest"
